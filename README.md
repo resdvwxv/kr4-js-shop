@@ -118,4 +118,5 @@ element.textContent = userInput;
 <script src="js/validation.js" defer></script>
 ```
 
+
 Порядок важен: `data.js` подключается первым — он содержит данные и функции, которые используют остальные файлы. `data.js` загружает `products.json` через `fetch` и предоставляет массив `products` всем остальным модулям.
